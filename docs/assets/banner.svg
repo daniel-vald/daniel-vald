@@ -22,8 +22,8 @@
     <rect x="882" y="146" width="116" height="100" rx="18" fill="#415874" stroke="#DDE9F8" stroke-width="3"/>
     <path d="M920 179 902 196 920 213M960 179l18 17-18 17M946 177l-12 38" fill="none" stroke="#FFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
     <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
-      <text x="147" y="175" fill="#FFF" font-size="84" font-weight="750" letter-spacing="-5">Daniel Vald</text>
-      <text x="128" y="240" fill="#FFF" font-size="31" font-weight="500">Swift / Rust / Python / Shell / С</text>
+      <text x="88" y="175" fill="#FFF" font-size="84" font-weight="750" letter-spacing="-5">Daniel Vald</text>
+      <text x="93" y="240" fill="#FFF" font-size="31" font-weight="500">Swift · Rust · Python · Shell · C</text>
     </g>
   </g>
 </svg>
