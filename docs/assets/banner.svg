@@ -12,16 +12,18 @@
   </defs>
   <g clip-path="url(#frame)">
     <rect width="1200" height="372" fill="url(#background)"/>
+    <path d="M676 0h524v372H568Z" fill="#B7CAE2" fill-opacity=".06"/>
     <path d="M676 0h524v372H568Z" fill="url(#grid)"/>
-    <g fill="none" stroke="#B7CAE2" stroke-width="2" stroke-opacity=".75" stroke-linecap="round">
-      <path d="M668 48h79l98 108h54M643 109h99l70 71h73M618 258h127l65-51h74M775 372v-68l93-78"/>
-      <path d="M991 161h61l90-92h58m-205 115h92l53-45h60m-206 64h83l70 73h53M983 227l53 56v89"/>
+    <g fill="none" stroke="#B7CAE2" stroke-width="2" stroke-opacity=".75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M660 55h87l105 105h42M644 110h100l71 71h79M604 248h158l41-41h91M580 331h145l105-105h68"/>
+      <path d="M994 161h58l90-92h58M994 184h93l53-45h60M994 224h81l70 73h55M965 242l71 64v66"/>
     </g>
-    <rect x="882" y="146" width="116" height="100" rx="18" fill="#415874" stroke="#DDE9F8" stroke-width="3"/><path d="m920 173-18 17 18 17m40-34 18 17-18 17m-14-36-12 38" fill="none" stroke="#FFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M676 0 568 372" fill="none" stroke="#B7CAE2" stroke-width="3" stroke-opacity=".85"/>
+    <rect x="882" y="146" width="116" height="100" rx="18" fill="#415874" stroke="#DDE9F8" stroke-width="3"/>
+    <path d="M920 179 902 196 920 213M960 179l18 17-18 17M946 177l-12 38" fill="none" stroke="#FFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
     <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
-      <text x="114" y="175" fill="#FFF" font-size="84" font-weight="750" letter-spacing="-5">Daniel Vald</text>
-      <text x="120" y="240" fill="#FFF" font-size="31" font-weight="500">Swift / Rust / Python / Shell / С</text>
-
+      <text x="147" y="175" fill="#FFF" font-size="84" font-weight="750" letter-spacing="-5">Daniel Vald</text>
+      <text x="128" y="240" fill="#FFF" font-size="31" font-weight="500">Swift / Rust / Python / Shell / С</text>
     </g>
   </g>
 </svg>
