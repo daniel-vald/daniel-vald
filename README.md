@@ -6,9 +6,9 @@
 
 # Daniel Vald
 
-Разрабатываю приложения для Mac, iPhone и iPad. Поддерживаю прошивку на базе OpenWrt для роутера Xiaomi.
+Универсальный разработчик на Swift, Rust, Python, Shell, C. Поддерживаю проект XWRT (основан на OpenWRT).
 
-| Проект | Что делает |
+| Проект | Функции |
 | --- | --- |
 | [WireFiles](https://github.com/daniel-vald/WireFiles) | Файловый менеджер SFTP и SCP для Mac, iPhone и iPad. |
 | [DVkeys](https://github.com/daniel-vald/DVkeys) | Переключение раскладки, диктовка и сниппеты для Mac. |
