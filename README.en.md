@@ -10,6 +10,4 @@ Versatile developer proficient in Swift, Rust, Python, Shell, and C. I maintain 
 
 | Project | Functions |
 | --- | --- |
-| [WireFiles](https://github.com/daniel-vald/WireFiles) | SFTP and SCP file management for Mac, iPhone, and iPad. |
-| [DVkeys](https://github.com/daniel-vald/DVkeys) | Keyboard layout switching, dictation, and snippets for Mac. |
 | [XWRT](https://github.com/daniel-vald/XWRT) | OpenWrt for the Xiaomi Router 10000 (RC01). |

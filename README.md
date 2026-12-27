@@ -10,6 +10,4 @@
 
 | Проект | Функции |
 | --- | --- |
-| [WireFiles](https://github.com/daniel-vald/WireFiles) | Файловый менеджер SFTP и SCP для Mac, iPhone и iPad. |
-| [DVkeys](https://github.com/daniel-vald/DVkeys) | Переключение раскладки, диктовка и сниппеты для Mac. |
 | [XWRT](https://github.com/daniel-vald/XWRT) | OpenWrt для Xiaomi Router 10000 (RC01). |
